@@ -1,4 +1,4 @@
-##Welcome to the ScadaSec wiki!
+##Welcome to the ScadaSec Wiki
 
 This page aims to host useful & interesting links pertaining to the security of SCADA/ICS systems 
 
