@@ -1,4 +1,4 @@
-<h3>Welcome to the ScadaSec Wiki</h3>
+<h3>Welcome to the Fortiguard SCADA Wiki</h3>
 
 This wiki aims to host resources pertaining to the security of SCADA/ICS equipment.
 
