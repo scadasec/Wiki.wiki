@@ -2,7 +2,7 @@
 
 #####Blog Posts 
 
-[(Known) SCADA Attacks Over The Years](http://blog.fortinet.com/post/known-scada-attacks-over-the-years) - Fortinet
+[(Known) SCADA Attacks Over The Years](http://blog.fortinet.com/post/known-scada-attacks-over-the-years)
 
 
 ##### Presentations
